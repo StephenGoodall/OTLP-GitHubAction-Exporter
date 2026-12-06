@@ -1,5 +1,5 @@
 opentelemetry.api
-opentelemetry.sdk>=1.45.2
+opentelemetry.sdk>=1.45.3
 opentelemetry.exporter.otlp.proto.grpc
 opentelemetry.exporter.otlp.proto.http
 opentelemetry.instrumentation.logging
