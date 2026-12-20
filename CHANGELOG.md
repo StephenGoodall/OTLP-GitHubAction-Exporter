@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.2.14](https://github.com/StephenGoodall/OTLP-GitHubAction-Exporter/compare/v3.2.13...v3.2.14) (2026-12-20)
+
+
+### Bug Fixes
+
+* **deps:** update opentelemetry-sdk requirement ([#53](https://github.com/StephenGoodall/OTLP-GitHubAction-Exporter/issues/53)) ([d1bc679](https://github.com/StephenGoodall/OTLP-GitHubAction-Exporter/commit/d1bc6790c80b16537a68f35646e15430a95aeb70))
+
 ## [3.2.13](https://github.com/StephenGoodall/OTLP-GitHubAction-Exporter/compare/v3.2.12...v3.2.13) (2026-11-02)
 
 
